@@ -53,3 +53,7 @@ Substitute an actual checkpoint filename. Compare source and reflection fingerpr
 ## Operational status
 
 Initial tooling only. Live backup, restore verification and scheduled/automatic checkpoint replication are not active until the owner completes key setup and runs a successful checkpoint. Use a manual snapshot after each milestone until the study engine's commit hook is integrated.
+
+## Full disaster recovery
+
+For encrypted copies of complete study ledgers and matching source texts, see [RECOVERY.md](RECOVERY.md). These archives stay outside the public repository. The metadata checkpoint workflow above remains available.
