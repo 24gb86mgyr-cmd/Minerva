@@ -6,3 +6,18 @@
 !/checkpoints/
 /checkpoints/*
 !/checkpoints/*.json.xz.age
+
+# Reviewed recovery source files only
+!/RECOVERY.md
+!/minerva_recovery/
+!/minerva_recovery/__init__.py
+!/minerva_recovery/__main__.py
+!/minerva_recovery/backup.py
+!/minerva_recovery/crypto.py
+!/recovery_tests/
+!/recovery_tests/test_backup.py
+!/scripts/
+!/scripts/install-macos-agent.py
+!/.github/
+!/.github/workflows/
+!/.github/workflows/minerva-recovery-tests.yml
