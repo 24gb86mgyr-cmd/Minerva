@@ -1,0 +1,8 @@
+# Deny by default; never stage raw source or private identity material.
+*
+!/.gitignore
+!/README.md
+!/minerva.py
+!/checkpoints/
+/checkpoints/*
+!/checkpoints/*.json.xz.age
