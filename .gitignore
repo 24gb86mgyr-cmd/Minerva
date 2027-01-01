@@ -21,3 +21,7 @@
 !/.github/
 !/.github/workflows/
 !/.github/workflows/minerva-recovery-tests.yml
+
+!/preserve.py
+!/recovery_tests/test_rome.py
+!/ROME.md
